@@ -1,0 +1,14 @@
+{
+  "pet_name": "小新",
+  "window_size": {
+    "width": 150,
+    "height": 150
+  },
+  "behavior": {
+    "random_interval": 5000,
+    "walk_duration": 3000
+  },
+  "animation": {
+    "frame_rate": 200
+  }
+}
